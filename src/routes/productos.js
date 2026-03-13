@@ -1,0 +1,11 @@
+const express = require('express');
+const router = express.Router();
+const { getProductos, getProducto, createProducto, updateProducto, deleteProducto, getStockBajo } = require('../controllers/productosController');
+const { verificarToken } = require('../middleware/authMiddleware');
+router.get('/', verificarToken, getProductos);
+router.get('/stock-bajo', verificarToken, getStockBajo);
+router.get('/:id', verificarToken, getProducto);
+router.post('/', verificarToken, createProducto);
+router.put('/:id', verificarToken, updateProducto);
+router.delete('/:id', verificarToken, deleteProducto);
+module.exports = router;
