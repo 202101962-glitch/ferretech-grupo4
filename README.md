@@ -69,3 +69,4 @@ ng serve
 
 ## Integrantes - Grupo 4
 - Kerwin Geovani Méndez Maldonado
+- Willians Gerardo Ayestas Alvarado
